@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand Vista &mdash; A Boutique Stay in the Heart of the City</title>
+  <meta name="description" content="A boutique hotel stay with thoughtful rooms, local character and a warm welcome.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">G</span>
+        <span class="brand-text">
+          <b>Grand Vista</b>
+          <span>Stays, with a sense of place</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#rooms" class="active">Rooms</a>
+        <a href="index.html#experiences">Experiences</a>
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#story">Our story</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-meta">
+        <span class="welcome"><i></i>Welcome &middot; Chennai</span>
+        <span class="avatar-nav">GV</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <div class="eyebrow">A boutique stay in the heart of the city</div>
+        <h1>Find your room <em>and feel at home.</em></h1>
+        <p>Thoughtful spaces, quiet comfort, and the kind of welcome you remember long after you check out.</p>
+      </div>
+      <div class="hero-cta">
+        <a href="#booking" class="btn btn-primary" data-scroll-booking>Reserve your stay</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION STRIP -->
+  <div class="locbar">
+    <div class="wrap locbar-in">
+      <span>
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        Chennai, India
+      </span>
+      <span>Independently hosted &middot; Est. 2026</span>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <section class="stats-band">
+    <div class="wrap">
+      <div class="stat-grid">
+        <div class="stat">
+          <div class="stat-top">
+            <span class="stat-lbl">Rooms available today</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5"/><path d="M3 18h18"/><path d="M7 11V7h10v4"/></svg>
+          </div>
+          <div class="stat-val"><span id="statAvailToday">0</span><small> / <span id="statTotalRooms">0</span></small></div>
+          <div class="stat-sub">Calculated from room status and active stays</div>
+        </div>
+        <div class="stat">
+          <div class="stat-top">
+            <span class="stat-lbl">Upcoming stays</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          </div>
+          <div class="stat-val" id="statArrivals">00</div>
+          <div class="stat-sub">Guests beginning their stay</div>
+        </div>
+        <div class="stat">
+          <div class="stat-top">
+            <span class="stat-lbl">Room collection</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 6a3 3 0 0 1 0 6M21 20a6 6 0 0 0-5-5.9"/></svg>
+          </div>
+          <div class="stat-val" id="statCollection">0</div>
+          <div class="stat-sub">Distinct rooms to make your own</div>
+        </div>
+        <div class="stat">
+          <div class="stat-top">
+            <span class="stat-lbl">Rooms from</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.6A3.9 3.9 0 0 1 12 7.6 3.9 3.9 0 0 1 19 10.4C19 15.6 12 20 12 20z"/></svg>
+          </div>
+          <div class="stat-val" id="statFrom">&#8377;0</div>
+          <div class="stat-sub">Per night &middot; sample rates</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section class="section" id="rooms">
+    <div class="wrap">
+      <div class="section-head row">
+        <div>
+          <div class="kicker">Your next chapter starts here</div>
+          <h2>Stay a little differently</h2>
+          <p>Explore the collection, then reserve the room that feels like yours.</p>
+        </div>
+        <div class="head-tools">
+          <label class="search-input">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="roomSearch" placeholder="Find a room">
+          </label>
+          <select id="roomFilter" class="filter-select"><option value="">All rooms</option></select>
+        </div>
+      </div>
+
+      <div class="room-grid" id="roomGrid"><!-- cards injected by app.js --></div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL BAND -->
+  <section class="band-section" id="experiences">
+    <div class="wrap editorial-band">
+      <div class="editorial-image">
+        <img src="assets/img/dining-room.avif" alt="Warmly lit dining room at the hotel restaurant" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow">Make your stay yours</p>
+        <h2>More than a room.<br><em>A feeling of belonging.</em></h2>
+        <p>Slow breakfasts, neighborhood discoveries, and a few thoughtful details that turn a visit into a story worth telling.</p>
+        <a class="subtle-link" href="#booking">Explore the hotel experience
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">A look around</div>
+        <h2>The Grand Vista gallery</h2>
+        <p>Spaces made for slow mornings, long lunches and easy evenings.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item"><img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=grand+hotel+lobby+interior+marble+floor+warm+lighting+reception+desk+luxury+interior+photography&image_size=landscape_4_3" alt="Hotel lobby" loading="lazy"></figure>
+        <figure class="gallery-item"><img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=rooftop+infinity+pool+at+sunset+overlooking+city+skyline+luxury+hotel+photography&image_size=landscape_4_3" alt="Rooftop pool" loading="lazy"></figure>
+        <figure class="gallery-item"><img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=elegant+hotel+breakfast+spread+on+wooden+table+morning+light+food+photography&image_size=landscape_4_3" alt="Breakfast spread" loading="lazy"></figure>
+        <figure class="gallery-item"><img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=luxurious+hotel+spa+treatment+room+candles+stone+wood+serene+interior+photography&image_size=landscape_4_3" alt="Hotel spa" loading="lazy"></figure>
+        <figure class="gallery-item"><img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=hotel+restaurant+terrace+at+golden+hour+table+settings+warm+ambiance+photography&image_size=landscape_4_3" alt="Restaurant terrace" loading="lazy"></figure>
+        <figure class="gallery-item"><img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=serene+hotel+courtyard+garden+with+greenery+stone+path+daylight+architecture+photography&image_size=landscape_4_3" alt="Courtyard garden" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="story-section" id="story">
+    <div class="wrap">
+      <div class="story-band">
+        <p class="eyebrow">Our story</p>
+        <h2>A quiet house in the middle of everything.</h2>
+        <p>Grand Vista began as a single restored townhouse and grew, room by room, into a place where travellers slow down. We kept the original stone, the tall windows and the feeling of coming home &mdash; then added the small comforts that make a stay feel effortless.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section section-alt" id="booking">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Reservations</div>
+        <h2>Reserve your stay</h2>
+        <p>Complete the details below. Your booking reference is generated instantly and saved to your bookings list.</p>
+      </div>
+
+      <div class="booking-shell">
+        <div class="panel">
+          <div id="formAlert" class="alert hidden"></div>
+          <form id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="guestName">Full Name <span class="req">*</span></label>
+                <input type="text" id="guestName" placeholder="e.g. Ananya Krishnan" autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="guestEmail">Email <span class="req">*</span></label>
+                <input type="email" id="guestEmail" placeholder="you@example.com" autocomplete="email">
+              </div>
+              <div class="field">
+                <label for="guestPhone">Phone <span class="req">*</span></label>
+                <input type="tel" id="guestPhone" placeholder="+91 90000 00000" autocomplete="tel">
+              </div>
+              <div class="field">
+                <label for="guests">Guests <span class="req">*</span></label>
+                <input type="number" id="guests" min="1" max="8" value="2">
+              </div>
+              <div class="field full">
+                <label for="roomSelect">Room <span class="req">*</span></label>
+                <select id="roomSelect"><!-- options injected --></select>
+                <span class="hint" id="capacityWarn"></span>
+              </div>
+              <div class="field">
+                <label for="checkIn">Check-in Date <span class="req">*</span></label>
+                <input type="date" id="checkIn">
+              </div>
+              <div class="field">
+                <label for="checkOut">Check-out Date <span class="req">*</span></label>
+                <input type="date" id="checkOut">
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="summary">
+          <h3>Your Reservation</h3>
+          <div class="row"><span>Room</span><b id="sumRoom">Select a room</b></div>
+          <div class="row"><span>Rate</span><b id="sumRate">&mdash;</b></div>
+          <div class="row"><span>Nights</span><b id="sumNights">&mdash;</b></div>
+          <div class="row"><span>Guests</span><b id="sumGuests">&mdash;</b></div>
+          <div class="divider"></div>
+          <div class="total"><span>Total</span><b id="sumTotal">&#8377;0</b></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h4>Grand Vista Hotel &amp; Suites</h4>
+          <p>A refined urban retreat blending quiet design with warm, unhurried hospitality. Made for business, family and leisure stays alike.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#rooms">Rooms &amp; Suites</a></li>
+            <li><a href="index.html#booking">Reserve a Stay</a></li>
+            <li><a href="bookings.html">My Bookings</a></li>
+            <li><a href="admin.html">Admin Dashboard</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>12 Marina Boulevard, Chennai 600001</li>
+            <li>+91 44 4000 1234</li>
+            <li>reservations@vistahotel.com</li>
+            <li>Front desk &mdash; open 24 hours</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Grand Vista Hotel. All rights reserved.</span>
+        <span class="gold">Stays, with a sense of place.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ROOM DETAIL MODAL -->
+  <div class="modal" id="roomModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="modal-gallery">
+        <div class="modal-hero"><img id="modalImage" src="" alt="" loading="lazy"></div>
+        <div class="modal-thumbs" id="modalThumbs"></div>
+      </div>
+      <div class="modal-body">
+        <p class="kicker" id="modalKicker">Room</p>
+        <h2 class="modal-title" id="modalTitle">Room</h2>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-meta" id="modalMeta"></div>
+        <h4 class="modal-subhead">Thoughtful details</h4>
+        <ul class="detail-list" id="modalDetails"></ul>
+        <div class="avail-bar" id="modalAvail"></div>
+        <div class="modal-foot">
+          <div class="modal-price"><b id="modalPrice">&#8377;0</b><span>/ night</span></div>
+          <button type="button" class="btn btn-primary" id="modalBook">
+            Book this room
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+        <p class="modal-note">Sample availability is based on the locally stored room and stay data.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
